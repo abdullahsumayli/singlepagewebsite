@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Abdullah Al-Sumaily | AI Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header id="home" class="nav_bar">
+    <div class="brand">
+      <a href="#home" class="home_icon" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none"
+             viewBox="0 0 24 24" stroke-width="1.5"
+             stroke="white" width="40">
+          <path stroke-linecap="round" stroke-linejoin="round"
+                d="M15 11.25l-3-3m0 0l-3 3m3-3v7.5M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </a>
+      <div class="brand_text">
+        <span class="brand_name">Abdullah</span>
+        <span class="brand_role">AI Engineer</span>
+      </div>
+    </div>
+    <nav class="nav_links">
+      <a class="topmenu" href="#about">About Me</a>
+      <a class="topmenu" href="#skills">Skills</a>
+      <a class="topmenu" href="#projects">Projects</a>
+      <a class="topmenu" href="#recommendations">Recommendations</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero_text">
+      <h1 class="profile_name">Abdullah Al-Sumaily</h1>
+      <p class="tagline">AI Engineer & Digital Transformation Specialist</p>
+      <p class="hero_summary">
+        I build AI-powered systems that clean data, automate workflows,
+        and turn vague ideas into measurable results.
+      </p>
+    </div>
+    <div class="hero_image">
+      <!-- صورة احترافية أونلاين -->
+      <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&w=600"
+           alt="Abdullah working with code" />
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about">
+    <h2>About Me</h2>
+    <div class="about_content">
+      <img
+        src="https://images.pexels.com/photos/3184328/pexels-photo-3184328.jpeg?auto=compress&w=200"
+        alt="Profile avatar"
+        class="about_avatar"
+      />
+      <p>
+        I help organizations move from scattered tools and manual spreadsheets
+        to clean, automated, AI-driven systems. My focus is clarity: understand
+        the real problem, design a lean architecture, and ship fast without noise.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills_grid">
+      <div class="skill_card">
+        <div class="skill_icon">🏗️</div>
+        <h3>Semantic HTML5</h3>
+        <p>Accessible, structured UI foundations.</p>
+      </div>
+      <div class="skill_card">
+        <div class="skill_icon">🎨</div>
+        <h3>Modern CSS</h3>
+        <p>Responsive layouts, clean visual systems.</p>
+      </div>
+      <div class="skill_card">
+        <div class="skill_icon">⚡</div>
+        <h3>JavaScript</h3>
+        <p>Interactive components and client logic.</p>
+      </div>
+      <div class="skill_card">
+        <div class="skill_icon">🤖</div>
+        <h3>AI & Automation</h3>
+        <p>Integrating LLMs and APIs into products.</p>
+      </div>
+      <div class="skill_card">
+        <div class="skill_icon">🔧</div>
+        <h3>System Design</h3>
+        <p>End-to-end flows that are maintainable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects_grid">
+      <div class="project_card">
+        <h3>CHOS Health OS</h3>
+        <p>AI wellness assistant with plans, insights, and progress dashboards.</p>
+      </div>
+      <div class="project_card">
+        <h3>DataPurity</h3>
+        <p>Data quality console for deduplication and PDPL-aware cleaning.</p>
+      </div>
+      <div class="project_card">
+        <h3>AI Support Hub</h3>
+        <p>Single-page chatbot portal for universities and enterprises.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECOMMENDATIONS -->
+  <section id="recommendations" class="section">
+    <h2>Recommendations</h2>
+
+    <div id="recommendation_list" class="recommendations_list">
+      <div class="recommendation">
+        Abdullah translates complex technical language into clear decisions.
+        His prototypes are fast, minimal, and focused on real outcomes.
+      </div>
+      <div class="recommendation">
+        Consistent, reliable, and structured. Abdullah documents clearly and
+        keeps stakeholders aligned without overpromising.
+      </div>
+      <div class="recommendation">
+        Strong grasp of AI, data, and UX. Delivers solutions that are both
+        useful and easy for teams to operate.
+      </div>
+    </div>
+
+    <div class="new_recommendation_box">
+      <textarea id="new_recommendation"
+        placeholder="Add a new recommendation (25-30 words)..."></textarea>
+      <button id="recommend_btn" onclick="addRecommendation()">
+        Submit Recommendation
+      </button>
+    </div>
+
+    <div id="popup" class="popup">
+      Thank you. Your recommendation has been added successfully.
+    </div>
+  </section>
+
+</body>
+</html>
